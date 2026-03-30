@@ -1,8 +1,9 @@
- What tools you installed
+What tools you installed
 Cursor IDE
 Claude Code Extension
 Codex Extension
 GitHub
+
 What steps you completed
 1. Installed Cursor IDE
 Downloaded and installed Cursor from the official website.
@@ -23,7 +24,8 @@ Added project documentation
 Used Git commands to commit changes
 Pushed the code to GitHub repository
 I open my web browser
-— What issues you ran into and how you solved them
+
+What issues you ran into and how you solved them
 Issue 1: Extension Login Problem
 Faced login issues while connecting extensions
 Solution: Restarted Cursor and re-authenticated accounts
