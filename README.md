@@ -1,4 +1,4 @@
-What tools you installed
+What tools you installed? 
 Cursor IDE
 Claude Code Extension
 Codex Extension
